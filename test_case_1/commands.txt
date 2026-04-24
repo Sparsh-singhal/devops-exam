@@ -15,7 +15,6 @@ sudo groupadd qa
 
 getent group developers
 getent group qa
-
 cut -d: -f1 /etc/group
 
 sudo useradd -m -g developers aman
