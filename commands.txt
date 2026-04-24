@@ -1,0 +1,8 @@
+mkdir node_project
+cd node_project
+npm init -y
+npm install express
+npm install -D @types/express
+touch index.js
+nano index.js
+node index.js
